@@ -20,7 +20,7 @@ Os 73 arquivos em `frames/` são a fonte da montagem. Edite os PNGs mantendo a t
 | 6 a 8 | waiting, running, review | Espera, trabalho e revisão |
 | 9 e 10 | look1, look2 | Olhar em 16 direções |
 
-A pasta `arte/` guarda a versão anterior e as três tiras de referência com fundo amarelo. A montagem usa os quadros já recortados.
+A pasta `arte/` guarda a versão anterior e as três tiras de referência com fundo verde. A montagem usa os quadros já recortados.
 
 ## Gerar a imagem e as animações
 
@@ -31,7 +31,7 @@ python -m pip install -r requirements.txt
 python gerar.py
 ```
 
-O script monta `Nox.png` no formato v2 de 1536 × 2288 pixels e atualiza os GIFs e o MP4 em `previas/`. As imagens estáticas da pasta registram a primeira versão. A duração da prévia é ilustrativa. O Pets controla a reprodução no aplicativo e precisa receber separadamente qualquer nova versão.
+O script monta `Nox.png` no formato v2 de 1536 × 2288 pixels e atualiza os GIFs e o MP4 em `previas/`. As imagens estáticas da pasta registram a versão com a pelagem preta revisada. A duração da prévia é ilustrativa. O Pets controla a reprodução no aplicativo e precisa receber separadamente qualquer nova versão.
 
 ## Publicar no GitHub
 
@@ -43,3 +43,4 @@ git push -u origin main
 ```
 
 Se estiver usando o ZIP, ele contém os arquivos sem o histórico. Depois de extrair, execute `git init -b main`, `git add .` e `git commit -m "Nox animado"` antes dos comandos acima.
+
