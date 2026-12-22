@@ -4,9 +4,11 @@
   <img src="previas/Nox.gif" width="192" height="208" alt="Nox em movimento">
 </p>
 
-<p align="center"><strong>Um projeto de Wesley Marchi</strong><br>9 animações · 73 quadros · 16 direções do olhar</p>
+<p align="center">9 animações · 73 quadros · 16 direções do olhar</p>
 
 Nox é um gato preto de olhos azul-claros criado para o Pets. Quando está sentado, pisca e enrola a cauda nas patas. Também corre, salta e dá uma cambalhota antes de voltar a sentar.
+
+[Guia de edição, geração e testes](DOCUMENTACAO.md) · [Condições de uso](LICENSE)
 
 ## Comece aqui
 
@@ -99,7 +101,7 @@ A [folha de sprites do Nox](Nox.png) usa o formato v2 de 1536 × 2288 pixels. S�
 
 ## Gerar e testar as prévias
 
-As instruções abaixo destinam-se à manutenção autorizada do projeto. Use Python 3.12 na raiz do repositório.
+Execute os comandos na raiz do repositório. O fluxo foi testado com Python 3.14.11.
 
 ### Windows com PowerShell
 
@@ -138,8 +140,17 @@ O ZIP contém os arquivos da versão atual. Para restaurar o histórico a partir
 
 </details>
 
-## Autoria e direitos
+## Autoria e condições de uso
 
-Projeto de **Wesley Marchi**, com ilustrações geradas com auxílio de IA.
+© 2026 **Wesley Marchi**. As ilustrações foram geradas com auxílio de IA.
 
-© 2026 Wesley Marchi. **Todos os direitos reservados.** Consulte o [LICENSE](LICENSE) para conhecer as condições de uso do código, da documentação e da arte.
+Você pode usar, copiar, modificar e compartilhar o Nox **apenas para fins não comerciais**. A [licença](LICENSE) abrange o código, a documentação, as ilustrações, os quadros de animação, as imagens, os GIFs e os vídeos.
+
+- **Uso privado.** Se você usa o Nox sem publicá-lo, exibi-lo em público ou distribuí-lo, pode dispensar o crédito.
+- **Publicação, exibição pública ou distribuição.** Dê crédito legível a **Wesley Marchi** como criador do projeto Nox, mesmo que use apenas parte do material ou uma versão modificada. Coloque o crédito em um local fácil de encontrar, como a descrição da publicação ou o README.
+- **Redistribuição de arquivos.** Mantenha o aviso de direitos autorais, inclua a [licença](LICENSE) e indique se você modificou os arquivos.
+- **Uso comercial proibido.** Mesmo com crédito, você não pode vender os arquivos, incluir o Nox em produtos ou serviços pagos nem usá-lo em publicidade ou conteúdo monetizado.
+
+### Exemplo de crédito
+
+> Nox — projeto de Wesley Marchi

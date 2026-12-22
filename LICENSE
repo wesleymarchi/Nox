@@ -1,14 +1,51 @@
-Copyright © 2026 Wesley Marchi
-Todos os direitos reservados. All rights reserved.
+Licença de uso não comercial com atribuição — Nox
+© 2026 Wesley Marchi
 
-Este aviso abrange o projeto Nox, incluindo código-fonte, documentação,
-ilustrações, quadros de animação, imagens, GIFs e vídeos, na medida dos
-direitos detidos pelo titular.
+1. Permissão
 
-A disponibilização deste repositório não concede licença para copiar,
-modificar, redistribuir, sublicenciar ou explorar comercialmente o material.
-Para esses usos, solicite autorização prévia por escrito a Wesley Marchi.
+Na medida dos direitos que detém, Wesley Marchi concede a qualquer pessoa
+permissão gratuita, mundial e não exclusiva para usar, copiar, modificar,
+exibir, distribuir e incorporar o Nox em outros projetos, exclusivamente
+para fins não comerciais, desde que cumpra as condições abaixo.
 
-Este aviso preserva as permissões previstas na legislação aplicável e nos
-termos da plataforma de hospedagem. As dependências e outros materiais de
-terceiros permanecem sujeitos às respectivas licenças.
+Esta licença abrange o código-fonte, a documentação, as ilustrações, os
+quadros de animação, as imagens, os GIFs e os vídeos do projeto Nox.
+
+2. Proibição de uso comercial
+
+É proibido usar o projeto ou qualquer parte dele, em versão original ou
+modificada, para obter vantagem comercial ou remuneração, mesmo que o
+autor receba crédito. Isso inclui vender arquivos, incorporar o Nox a
+produtos ou serviços pagos e usá-lo em publicidade ou conteúdo monetizado.
+
+3. Crédito obrigatório
+
+Ao publicar, exibir publicamente ou distribuir o projeto ou parte dele,
+em versão original ou modificada, dê crédito legível a Wesley Marchi
+como criador do projeto Nox. O crédito pode aparecer junto ao material,
+na descrição da publicação, no README, na documentação ou na seção de
+créditos, desde que seja fácil de encontrar para quem recebe ou vê o
+material.
+
+Exemplo de crédito
+
+    Nox — projeto de Wesley Marchi
+O nome Wesley Marchi é obrigatório.
+O uso privado não comercial, sem publicação, exibição pública ou distribuição,
+dispensa a exibição de crédito.
+
+4. Redistribuição e alterações
+
+Ao distribuir cópias dos arquivos originais ou modificados, mantenha
+o aviso de direitos autorais e inclua esta licença nos arquivos ou na
+documentação que os acompanha. Se fizer alterações, indique que se trata
+de uma versão modificada. O crédito não implica endosso de Wesley Marchi.
+
+5. Limites
+
+Esta licença não restringe os usos permitidos por lei. Dependências e
+materiais de terceiros continuam sujeitos às respectivas licenças.
+
+O material é fornecido no estado em que se encontra, sem garantias.
+Na medida permitida por lei, Wesley Marchi não responde por danos
+decorrentes do uso do material.
