@@ -32,6 +32,7 @@ def build():
             same = saved.size == atlas.size and saved.convert("RGBA").tobytes() == atlas.tobytes()
     if not same:
         atlas.save(current)
+    atlas.crop((0, 0, 1536, 1872)).save(ROOT / "Nox-web.png")
     return rows
 
 

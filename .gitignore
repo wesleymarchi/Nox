@@ -23,3 +23,5 @@
 *.pem
 *.key
 *.log
+
+!/Nox-web.png

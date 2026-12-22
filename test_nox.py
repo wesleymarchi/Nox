@@ -24,6 +24,12 @@ class TestNox(unittest.TestCase):
                         self.assertTrue(frame.getbbox())
                         self.assertTrue(cell.tobytes() == frame.convert("RGBA").tobytes(), (state, i))
 
+    def test_web(self):
+        with Image.open(ROOT / "Nox.png") as atlas, Image.open(ROOT / "Nox-web.png") as web:
+            self.assertEqual(web.size, (1536, 1872))
+            self.assertEqual(web.mode, "RGBA")
+            self.assertTrue(web.tobytes() == atlas.crop((0, 0, 1536, 1872)).tobytes())
+
     def test_previews(self):
         for name, count in zip(STATES + ["Nox"], COUNTS + [73], strict=True):
             with Image.open(ROOT / "previas" / (name + ".gif")) as gif:
